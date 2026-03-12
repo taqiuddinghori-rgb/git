@@ -13,4 +13,4 @@ function increase(){
     setTimeout(() => {
         counter.classList.remove("pop");
     },200);
-}
+}   
